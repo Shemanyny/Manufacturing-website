@@ -1,0 +1,1681 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/*NAV-BAR
+NAVBAR TOP
+*/
+.navbar-top {
+  font-family: sans-serif;
+  font-weight: bolder;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  padding: 5px;
+}
+
+.navbar-top a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+.nav-top ul,
+li {
+  list-style: none;
+}
+
+.navbar-top li {
+  display: inline;
+  margin-right: 30px;
+}
+
+.logo {
+  margin-right: 1100px;
+  color: white;
+  font-family: sans-serif;
+  font-size: 13px;
+  font-weight: bolder;
+  cursor: pointer;
+}
+
+/*NAV-BAR
+NAVBAR BOTTOM
+*/
+
+.navbar-bottom {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-weight: bolder;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+.navbar-bottom a {
+  color: black;
+  text-decoration: none;
+  font-size: 17px;
+  margin-left: 15px;
+}
+.nav-top ul,
+li {
+  list-style: none;
+}
+
+.nav-links li {
+  display: inline;
+  margin-right: 9px;
+  font-family: sans-serif;
+  font-size: 17px;
+  font-weight: bolder;
+  cursor: pointer;
+}
+
+.logo2 {
+  margin-left: -215px;
+  font-family: sans-serif;
+  font-size: 13px;
+  font-weight: bolder;
+  cursor: pointer;
+}
+.nav-container2 input {
+  margin-left: 10px;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  border-bottom: 1px solid #d0d0d0;
+}
+
+.fa-xmark {
+  margin-left: 300px;
+}
+
+.fa-magnifying-glass {
+  cursor: pointer;
+}
+
+/*HERO-OVERLAY*/
+.hero-overlay {
+  position: relative;
+  width: 100%;
+  height: 57vh;
+  background-image: url("img/75863b83e92747998599fbd417c5d6da.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+.hero-text {
+  padding: 100px;
+  margin-left: 200px;
+}
+
+.hero-text h4 {
+  color: #d0d0d0;
+  margin-top: 40px;
+}
+.hero-text h1 {
+  color: white;
+  margin-top: 10px;
+  font-size: 50px;
+}
+.hero-text h5 {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: white;
+  margin-top: 40px;
+  font-size: 20px;
+}
+
+.btn {
+  background-color: #b81830;
+  color: white;
+  font-weight: bold;
+  width: 200px;
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 40px;
+}
+
+.btn:hover {
+  background-color: #8b1224;
+  color: white;
+  cursor: pointer;
+  transition: ease-in-out 0.3s;
+}
+
+/*HERO-NAV*/
+.hero-nav2 {
+  background-color: white;
+}
+.nav-background {
+  padding: 15px;
+}
+.nav-background h5 {
+  font-size: 12px;
+  margin-left: 350px;
+}
+.grid-container {
+  background-color: #f4f4f4;
+  padding: 50px;
+}
+
+.grid-container h1 {
+  font-size: 40px;
+  margin-left: 500px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 20px;
+  justify-items: center; /* center items horizontally */
+  align-items: center; /* center items vertically */
+  justify-content: center; /* center grid container */
+  width: 8px; /* set a max width */
+  margin: 0 auto; /* center the container */
+  padding: 50px;
+}
+
+.grid img {
+  width: 400px;
+}
+
+.comp-pic img {
+  width: 100px;
+}
+
+.bottom-section {
+  display: flex;
+  justify-content: center;
+  background-color: #f4f4f4;
+  padding: 10px;
+}
+.bottom-section p {
+  font-family: sans-serif;
+  margin: 90px;
+  border: 10px;
+  text-align: left;
+  font-size: 16px;
+  margin-left: 30px;
+  line-height: 1.6;
+}
+
+.rebate-container {
+  background-color: black;
+  color: white;
+}
+
+.rebate-child h1 {
+  margin-left: 350px;
+}
+
+.rebate-child h3 {
+  margin-right: 500px;
+  font-weight: lighter;
+}
+
+.rebate-child {
+  display: inline;
+  display: flex;
+  padding: 60px;
+}
+
+.rebate-btn1 {
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  width: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 40px;
+  cursor: pointer;
+}
+
+.rebate-btn1:hover {
+  background-color: #8b1224;
+  color: white;
+  cursor: pointer;
+  transition: ease-in-out 0.3s;
+}
+
+.rebate-btn2 {
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  width: 200px;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid white;
+  margin-top: 40px;
+  cursor: pointer;
+}
+
+button {
+  margin-right: 10px;
+}
+
+.container {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.claim-header {
+  color: #d00000;
+  font-size: 26px;
+}
+
+.claim-header a {
+  color: #a10000;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.rebate-list {
+  font-size: 18px;
+  list-style-type: disc;
+  margin-top: 20px;
+}
+
+.rebate-list li {
+  font-size: 20px;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.easy-header {
+  color: #d00000;
+  font-size: 24px;
+  margin-top: 40px;
+}
+
+.steps {
+  line-height: 1.6;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+.steps li {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.steps a {
+  color: #c00000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.rebate-anchor:hover {
+  font-weight: bold;
+  color: #8b1232;
+}
+
+.paragraph {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: 20px;
+  line-height: 1.9;
+  margin-top: 20px;
+  text-align: justify;
+}
+
+.paragraph a {
+  color: red;
+  text-decoration: none;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/*FOOTER*/
+footer {
+  background-color: #111;
+  padding: 40px 60px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-section {
+  color: white;
+  min-width: 180px;
+}
+
+.footer-section h4 {
+  font-size: 14px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  position: relative;
+  font-weight: bold;
+}
+
+.footer-section h4::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 25px;
+  height: 2px;
+  background-color: red;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin: 8px 0;
+}
+
+.footer-section ul li a {
+  font-size: 14px;
+  color: white;
+  text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+  text-decoration: none;
+}
+
+.newsletter {
+  margin-top: 15px;
+}
+
+.newsletter button {
+  font-family: sans-serif;
+  background-color: white;
+  color: black;
+  padding: 10px 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.footer-btn:hover {
+  background-color: red;
+  transition: ease-in-out 0.3s;
+}
+
+.social-icons {
+  margin-top: 20px;
+}
+
+.social-icons a {
+  display: inline-block;
+  color: white;
+  background-color: #c00;
+  margin-right: 8px;
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.bottom-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 5px solid red;
+  padding: 20px 60px;
+  font-size: 14px;
+  background-color: #111;
+  color: #aaa;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  color: white;
+  padding: 5px 10px;
+  font-weight: bold;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.language {
+  color: white;
+  font-weight: lighter;
+  font-size: 14px;
+}
+
+.copyright {
+  color: white;
+}
+
+/* Large devices (desktops, up to 1200px) */
+
+@media (max-width: 1280px) {
+  .logo {
+    margin-right: 500px;
+  }
+  .logo2 {
+    margin-left: 0px;
+  }
+  .fa-xmark {
+    margin-left: 10px;
+  }
+  .hero-text {
+    margin-left: 100px;
+    padding: 50px;
+  }
+  .nav-background h5 {
+    margin-left: 100px;
+  }
+  .grid-container h1 {
+    margin-left: 0;
+    text-align: center;
+  }
+  .rebate-child {
+    padding: 40px 60px;
+  }
+
+  .rebate-list li {
+    font-size: 20px;
+    margin-top: 20px;
+    text-align: justify;
+  }
+
+  .rebate-child h1 {
+    font-size: 30px;
+    margin: auto;
+  }
+
+  .rebate-child h3 {
+    margin: auto;
+    font-weight: lighter;
+    margin-top: 20px;
+  }
+
+  .rebate-child {
+    display: inline;
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+  }
+
+  .rebate-btn1 {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 40px;
+    cursor: pointer;
+    margin-right: 20px;
+  }
+
+  .rebate-btn2 {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid white;
+    margin-top: 40px;
+    cursor: pointer;
+  }
+
+  button {
+    margin: auto;
+  }
+  .bottom-section p {
+    margin: 20px auto;
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 1114px) {
+  .navbar-top {
+    font-family: sans-serif;
+    font-weight: bolder;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    padding: 5px;
+  }
+
+  .navbar-top a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  .nav-links li {
+    display: inline;
+    margin-right: 50px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    cursor: pointer;
+  }
+  .nav-top ul,
+  li {
+    list-style: none;
+  }
+
+  .navbar-top li {
+    display: inline;
+    margin-right: 50px;
+  }
+
+  .logo {
+    margin-right: 200px;
+    color: white;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: bolder;
+    cursor: pointer;
+  }
+
+  /*NAV-BAR
+NAVBAR BOTTOM
+*/
+
+  .navbar-bottom {
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+    font-weight: bolder;
+    background-color: white;
+    display: flex;
+    padding: 10px;
+  }
+
+  .navbar-bottom a {
+    color: black;
+    text-decoration: none;
+    font-size: 17px;
+    margin-left: 15px;
+  }
+
+  .nav-links li {
+    display: inline;
+    margin-right: 50px;
+    font-family: sans-serif;
+    font-size: 25px;
+    font-weight: bolder;
+    cursor: pointer;
+  }
+
+  .logo2 {
+    margin-right: -2px;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: bolder;
+    cursor: pointer;
+  }
+  .nav-container2 input {
+    margin-left: 10px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    border-bottom: 1px solid #d0d0d0;
+  }
+
+  .fa-xmark {
+    margin-left: 300px;
+  }
+
+  .fa-magnifying-glass {
+    cursor: pointer;
+  }
+
+  .hero-overlay {
+    height: 50vh;
+    padding: 10px;
+  }
+  .hero-text h4 {
+    font-size: 0px;
+  }
+
+  .btn {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 10px;
+  }
+
+  .nav-background h5 {
+    margin-left: 10px;
+    font-size: 20px;
+  }
+
+  .grid-container h1 {
+    font-size: 25px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 9px;
+    justify-items: center; /* center items horizontally */
+    align-items: center; /* center items vertically */
+    justify-content: center; /* center grid container */
+    width: 8px; /* set a max width */
+    margin: 0 auto; /* center the container */
+    padding: 15px;
+  }
+
+  .grid img {
+    width: 300px;
+  }
+
+  .bottom-section p {
+    font-size: 20px;
+    text-align: justify;
+  }
+
+  .rebate-list li {
+    font-size: 20px;
+    margin-top: 20px;
+    text-align: justify;
+  }
+
+  .rebate-child h1 {
+    font-size: 30px;
+    margin: auto;
+  }
+
+  .rebate-child h3 {
+    margin: auto;
+    font-weight: lighter;
+    margin-top: 20px;
+  }
+
+  .rebate-child {
+    display: inline;
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+  }
+
+  .rebate-btn1 {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 40px;
+    cursor: pointer;
+  }
+
+  .rebate-btn2 {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid white;
+    margin-top: 40px;
+    cursor: pointer;
+  }
+
+  button {
+    margin: auto;
+  }
+
+  .paragraph {
+    padding: 20px;
+
+    line-height: 1.9;
+    text-align: justify;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+  }
+
+  .footer-section {
+    color: white;
+    min-width: 180px;
+  }
+
+  .footer-section h4 {
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    position: relative;
+    font-weight: bold;
+  }
+
+  .footer-section h4::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 25px;
+    height: 2px;
+    background-color: red;
+  }
+
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-section ul li {
+    margin: 8px 0;
+  }
+
+  .footer-section ul li a {
+    font-size: 15px;
+    color: white;
+    text-decoration: none;
+  }
+
+  .footer-section ul li a:hover {
+    text-decoration: none;
+  }
+
+  .newsletter {
+    margin-top: 15px;
+  }
+
+  .newsletter button {
+    font-family: sans-serif;
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .footer-btn:hover {
+    background-color: red;
+    color: white;
+    transition: ease-in-out 0.3s;
+  }
+
+  .social-icons {
+    margin-top: 20px;
+  }
+
+  .social-icons a {
+    display: inline-block;
+    color: white;
+    background-color: #c00;
+    margin-right: 8px;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 19px;
+  }
+
+  .bottom-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid red;
+    padding: 20px 60px;
+    font-size: 14px;
+    background-color: #111;
+    color: #aaa;
+  }
+
+  .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo img {
+    color: white;
+    padding: 5px 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+
+  .language {
+    color: white;
+    font-weight: lighter;
+    font-size: 14px;
+  }
+
+  .copyright {
+    font-size: 15px;
+    margin-right: 110px;
+    color: white;
+  }
+}
+
+/* Medium devices (tablets, up to 992px) */
+@media (max-width: 992px) {
+  .navbar-top {
+    display: none; /* Hide top nav on tablets */
+  }
+  .navbar-bottom {
+    justify-content: space-between;
+    padding: 10px 30px;
+  }
+  .nav-links {
+    display: none; /* Hide main nav links, maybe show a hamburger icon? */
+  }
+  .logo2 {
+    margin-left: 0;
+  }
+  .hero-text {
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+  }
+  .hero-text h1 {
+    font-size: 36px;
+  }
+  .nav-background h5 {
+    margin: 0;
+    text-align: center;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr); /* Two columns on tablets */
+    padding: 20px;
+  }
+  .grid img {
+    width: 100%;
+    max-width: 350px;
+  }
+  .rebate-child {
+    flex-direction: column;
+    text-align: center;
+  }
+  .rebate-child h1,
+  .rebate-child h3 {
+    margin-bottom: 10px;
+  }
+  .rebate-buttons button {
+    margin: 5px;
+  }
+  .footer-container {
+    flex-direction: column;
+  }
+  .bottom-footer {
+    flex-direction: column;
+  }
+  .logo-section {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 800px) {
+  .navbar-bottom {
+    padding: 10px 15px;
+    flex-wrap: wrap;
+  }
+  .logo2 {
+    width: 100px;
+  }
+  .nav-container2 .nav-links {
+    display: none;
+  }
+  .hero-overlay {
+    height: 50vh;
+    padding: 10px;
+  }
+  .hero-text h4 {
+    font-size: 20px;
+  }
+
+  .btn {
+    background-color: #240509;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+  }
+
+  .nav-background h5 {
+    font-size: 20px;
+  }
+
+  .grid-container h1 {
+    font-size: 25px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 9px;
+    justify-items: center; /* center items horizontally */
+    align-items: center; /* center items vertically */
+    justify-content: center; /* center grid container */
+    width: 8px; /* set a max width */
+    margin: 0 auto; /* center the container */
+    padding: 15px;
+  }
+
+  .grid img {
+    width: 300px;
+  }
+
+  .bottom-section p {
+    font-size: 20px;
+    text-align: justify;
+  }
+
+  .rebate-list li {
+    font-size: 20px;
+    margin-top: 20px;
+    text-align: justify;
+  }
+
+  .rebate-child h1 {
+    font-size: 30px;
+    margin: auto;
+  }
+
+  .rebate-child h3 {
+    margin: auto;
+    font-weight: lighter;
+    margin-top: 20px;
+  }
+
+  .rebate-child {
+    display: inline;
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+  }
+
+  .rebate-btn1 {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 40px;
+    cursor: pointer;
+  }
+
+  .rebate-btn2 {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid white;
+    margin-top: 40px;
+    cursor: pointer;
+  }
+
+  button {
+    margin: auto;
+  }
+
+  .paragraph {
+    padding: 20px;
+
+    line-height: 1.9;
+    text-align: justify;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+  }
+
+  .footer-section {
+    color: white;
+    min-width: 180px;
+  }
+
+  .footer-section h4 {
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    position: relative;
+    font-weight: bold;
+  }
+
+  .footer-section h4::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 25px;
+    height: 2px;
+    background-color: red;
+  }
+
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-section ul li {
+    margin: 8px 0;
+  }
+
+  .footer-section ul li a {
+    font-size: 15px;
+    color: white;
+    text-decoration: none;
+  }
+
+  .footer-section ul li a:hover {
+    text-decoration: none;
+  }
+
+  .newsletter {
+    margin-top: 15px;
+  }
+
+  .newsletter button {
+    font-family: sans-serif;
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .footer-btn:hover {
+    background-color: red;
+    color: white;
+    transition: ease-in-out 0.3s;
+  }
+
+  .social-icons {
+    margin-top: 20px;
+  }
+
+  .social-icons a {
+    display: inline-block;
+    color: white;
+    background-color: #c00;
+    margin-right: 8px;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 19px;
+  }
+
+  .bottom-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid red;
+    padding: 20px 60px;
+    font-size: 14px;
+    background-color: #111;
+    color: #aaa;
+  }
+
+  .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo img {
+    color: white;
+    padding: 5px 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+
+  .language {
+    color: white;
+    font-weight: lighter;
+    font-size: 14px;
+  }
+
+  .copyright {
+    font-size: 15px;
+    margin-right: 110px;
+    color: white;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-bottom {
+    padding: 10px 15px;
+    flex-wrap: wrap;
+  }
+  .logo2 {
+    width: 100px;
+  }
+  .nav-container2 .nav-links {
+    display: none;
+  }
+  .hero-overlay {
+    height: 50vh;
+    padding: 10px;
+  }
+  .hero-text h4 {
+    font-size: 20px;
+  }
+
+  .btn {
+    background-color: #240509;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+  }
+
+  .nav-background h5 {
+    font-size: 20px;
+  }
+
+  .grid-container h1 {
+    font-size: 25px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 9px;
+    justify-items: center; /* center items horizontally */
+    align-items: center; /* center items vertically */
+    justify-content: center; /* center grid container */
+    width: 8px; /* set a max width */
+    margin: 0 auto; /* center the container */
+    padding: 15px;
+  }
+
+  .grid img {
+    width: 300px;
+  }
+
+  .bottom-section p {
+    font-size: 20px;
+    text-align: justify;
+  }
+  .rebate-child h1 {
+    font-size: 30px;
+    margin: auto;
+  }
+
+  .rebate-child h3 {
+    margin: auto;
+    font-weight: lighter;
+    margin-top: 20px;
+  }
+
+  .rebate-child {
+    display: inline;
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+  }
+
+  .rebate-btn1 {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 40px;
+    cursor: pointer;
+  }
+
+  .rebate-btn2 {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid white;
+    margin-top: 40px;
+    cursor: pointer;
+  }
+
+  button {
+    margin: auto;
+  }
+
+  .paragraph {
+    font-size: 19px;
+    line-height: 1.9;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+  }
+
+  .footer-section {
+    color: white;
+    min-width: 180px;
+  }
+
+  .footer-section h4 {
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    position: relative;
+    font-weight: bold;
+  }
+
+  .footer-section h4::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 25px;
+    height: 2px;
+    background-color: red;
+  }
+
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-section ul li {
+    margin: 8px 0;
+  }
+
+  .footer-section ul li a {
+    font-size: 15px;
+    color: white;
+    text-decoration: none;
+  }
+
+  .footer-section ul li a:hover {
+    text-decoration: none;
+  }
+
+  .newsletter {
+    margin-top: 15px;
+  }
+
+  .newsletter button {
+    font-family: sans-serif;
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .footer-btn:hover {
+    background-color: red;
+    color: white;
+    transition: ease-in-out 0.3s;
+  }
+
+  .social-icons {
+    margin-top: 20px;
+  }
+
+  .social-icons a {
+    display: inline-block;
+    color: white;
+    background-color: #c00;
+    margin-right: 8px;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 19px;
+  }
+
+  .bottom-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid red;
+    padding: 20px 60px;
+    font-size: 14px;
+    background-color: #111;
+    color: #aaa;
+  }
+
+  .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo img {
+    color: white;
+    padding: 5px 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+
+  .language {
+    color: white;
+    font-weight: lighter;
+    font-size: 14px;
+  }
+
+  .copyright {
+    font-size: 15px;
+    margin-right: 110px;
+    color: white;
+  }
+}
+
+/* Extra-small devices (up to 576px) */
+@media (max-width: 576px) {
+  .logo {
+    margin-right: 0;
+  }
+  .hero-text h1 {
+    font-size: 25px;
+  }
+  .hero-text h5 {
+    font-size: 14px;
+  }
+
+  .btn {
+    background-color: #b81830;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 5px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 40px;
+  }
+
+  .grid-container h1 {
+    font-size: 14px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 9px;
+    justify-items: center; /* center items horizontally */
+    align-items: center; /* center items vertically */
+    justify-content: center; /* center grid container */
+    width: 8px; /* set a max width */
+    margin: 0 auto; /* center the container */
+    padding: 15px;
+  }
+
+  .grid img {
+    width: 150px;
+  }
+
+  .bottom-section p {
+    font-family: sans-serif;
+    margin: 0px;
+    border: 10px;
+    text-align: justify;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .rebate-child h1 {
+    margin-left: 30px;
+  }
+
+  .rebate-child h3 {
+    margin: auto;
+    font-weight: lighter;
+  }
+
+  .rebate-child {
+    display: inline;
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+  }
+
+  .rebate-btn1 {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 40px;
+    cursor: pointer;
+  }
+
+  .rebate-btn1:hover {
+    background-color: #8b1224;
+    color: white;
+    cursor: pointer;
+    transition: ease-in-out 0.3s;
+  }
+
+  .rebate-btn2 {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid white;
+    margin-top: 40px;
+    cursor: pointer;
+  }
+
+  button {
+    margin: auto;
+  }
+
+  .container h2 {
+    font-size: 15px;
+  }
+
+  .steps {
+    line-height: 1;
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  }
+
+  .steps li {
+    font-size: 15px;
+    margin-bottom: 10px;
+    padding: 10px;
+  }
+
+  .steps a {
+    color: #c00000;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  .rebate-anchor:hover {
+    font-weight: bold;
+    color: #8b1232;
+  }
+
+  .paragraph {
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-top: 20px;
+    text-align: justify;
+    padding: 15px;
+  }
+
+  .paragraph a {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  .rebate-list {
+    font-size: 10px;
+    margin-top: 20px;
+  }
+
+  .rebate-list li {
+    font-size: 12px;
+    margin-bottom: 10px;
+    line-height: 1.6;
+    padding: 4px;
+    text-align: justify;
+  }
+
+  footer {
+    background-color: #111;
+    padding: 30px 40px;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+  }
+
+  .footer-section {
+    color: white;
+    min-width: 180px;
+  }
+
+  .footer-section h4 {
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    position: relative;
+    font-weight: bold;
+  }
+
+  .footer-section h4::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 25px;
+    height: 2px;
+    background-color: red;
+  }
+
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-section ul li {
+    margin: 8px 0;
+  }
+
+  .footer-section ul li a {
+    font-size: 14px;
+    color: white;
+    text-decoration: none;
+  }
+
+  .footer-section ul li a:hover {
+    text-decoration: none;
+  }
+
+  .newsletter {
+    margin-top: 15px;
+  }
+
+  .newsletter button {
+    font-family: sans-serif;
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .footer-btn:hover {
+    background-color: red;
+    transition: ease-in-out 0.3s;
+  }
+
+  .social-icons {
+    margin-top: 20px;
+  }
+
+  .social-icons a {
+    display: inline-block;
+    color: white;
+    background-color: #c00;
+    margin-right: 8px;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+
+  .bottom-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid red;
+    padding: 20px 60px;
+    font-size: 14px;
+    background-color: #111;
+    color: #aaa;
+  }
+
+  .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo {
+    color: white;
+    padding: 5px 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+
+  .language {
+    color: white;
+    font-weight: lighter;
+    font-size: 14px;
+  }
+
+  .copyright {
+    color: white;
+  }
+}
